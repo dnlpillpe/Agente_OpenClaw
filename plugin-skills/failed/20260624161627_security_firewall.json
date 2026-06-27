@@ -1,0 +1,49 @@
+{
+    "report_version": "1.0",
+    "agent": {
+        "name": "ClawBot",
+        "version": "1.0"
+    },
+    "skill": {
+        "id": "security_firewall",
+        "name": "Firewall Configuration Analyzer",
+        "category": "network"
+    },
+    "execution": {
+        "timestamp": "2026-06-16T21:14:52.154891Z",
+        "hostname": "kali",
+        "os": "Linux-6.19.14+kali-amd64-x86_64-with-glibc2.42",
+        "duration_ms": 115
+    },
+    "summary": {
+        "status": "warning",
+        "security_score": 30,
+        "critical": 0,
+        "high": 1,
+        "medium": 0,
+        "low": 0,
+        "info": 0
+    },
+    "findings": [
+        {
+            "id": "FW-000",
+            "severity": "HIGH",
+            "title": "Firewall not detected",
+            "description": "No supported firewall (UFW, nftables or iptables) was detected.",
+            "resource": "System",
+            "status": "OPEN",
+            "details": {}
+        }
+    ],
+    "recommendations": [
+        {
+            "priority": "HIGH",
+            "title": "Install a firewall",
+            "description": "Enable UFW or configure nftables/iptables to restrict unnecessary inbound traffic."
+        }
+    ],
+    "metadata": {
+        "firewall": null,
+        "status": "not_found"
+    }
+}

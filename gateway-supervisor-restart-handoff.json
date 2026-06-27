@@ -1,0 +1,1 @@
+{"kind":"gateway-supervisor-restart-handoff","version":1,"intentId":"e1dd8f29-6fe0-4fdb-925b-622e76ba83e7","pid":6072,"processInstanceId":"a5a227b1-418f-49e5-9b44-4821fde19395","createdAt":1782530774567,"expiresAt":1782530834567,"reason":"gateway.restart","source":"operator-restart","restartKind":"full-process","supervisorMode":"systemd"}

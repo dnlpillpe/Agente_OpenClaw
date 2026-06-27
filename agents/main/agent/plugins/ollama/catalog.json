@@ -1,0 +1,48 @@
+{
+  "generatedBy": "openclaw-plugin-model-catalog-v1",
+  "providers": {
+    "ollama": {
+      "api": "ollama",
+      "apiKey": "ollama-local",
+      "baseUrl": "http://127.0.0.1:11434",
+      "models": [
+        {
+          "contextWindow": 524288,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "minimax-m3:cloud",
+          "input": [
+            "text",
+            "image"
+          ],
+          "name": "minimax-m3:cloud",
+          "reasoning": true
+        },
+        {
+          "compat": {
+            "supportsTools": true,
+            "supportsUsageInStreaming": true
+          },
+          "contextWindow": 262144,
+          "cost": {
+            "cacheRead": 0,
+            "cacheWrite": 0,
+            "input": 0,
+            "output": 0
+          },
+          "id": "qwen3:4b",
+          "input": [
+            "text"
+          ],
+          "maxTokens": 8192,
+          "name": "qwen3:4b",
+          "reasoning": true
+        }
+      ]
+    }
+  }
+}

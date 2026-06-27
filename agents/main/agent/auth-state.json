@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lastGood": {
+    "ollama": "ollama:default"
+  },
+  "usageStats": {
+    "ollama:default": {
+      "lastUsed": 1780269304711,
+      "errorCount": 0
+    }
+  }
+}

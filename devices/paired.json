@@ -1,0 +1,89 @@
+{
+  "ad05f8057d7ec999cc322b5d50483f02015b9dd45c8309f7238da49e4171617e": {
+    "approvedAtMs": 1780266987163,
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "clientId": "openclaw-tui",
+    "clientMode": "ui",
+    "createdAtMs": 1780266987163,
+    "deviceId": "ad05f8057d7ec999cc322b5d50483f02015b9dd45c8309f7238da49e4171617e",
+    "displayName": "openclaw-tui",
+    "platform": "linux",
+    "publicKey": "fEwPOYcrjakG-80r11MFpTOLfn19XsNnYyGycvdDaRA",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "createdAtMs": 1780266987163,
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.read",
+          "operator.write",
+          "operator.approvals",
+          "operator.pairing"
+        ],
+        "token": "AAAAWCAl7SnR7Eazq4jMJ2MiKMTdoJoeLx9Wga7cNfs"
+      }
+    }
+  },
+  "c262915e86a5849807b14e1dbc4e819e75ea2accbef6f7e8ffd3d694d76cdc35": {
+    "deviceId": "c262915e86a5849807b14e1dbc4e819e75ea2accbef6f7e8ffd3d694d76cdc35",
+    "publicKey": "tk57Wws1EkBjxMu40TwdWFgv-J6kEH6lkEFDd4p_hv8",
+    "platform": "Linux x86_64",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "QlzAtaEPz082g1sCDqU9v4A_22B4SWFpicHpySnzDXY",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "issuer": {
+          "kind": "shared-gateway-auth",
+          "generation": "3ORqY-GiOfa3lxXoKqaNvJRNAE9F8-I1pktbKCzjh9k"
+        },
+        "createdAtMs": 1780268062334,
+        "rotatedAtMs": 1780268062359,
+        "lastUsedAtMs": 1782530825046
+      }
+    },
+    "createdAtMs": 1780268062334,
+    "approvedAtMs": 1780268062334
+  }
+}

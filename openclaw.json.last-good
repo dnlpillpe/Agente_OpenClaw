@@ -1,0 +1,100 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "ollama/minimax-m3:cloud"
+      },
+      "workspace": "/home/kali/.openclaw/workspace"
+    }
+  },
+  "gateway": {
+    "auth": {
+      "mode": "token",
+      "token": "15e1a4a2ff05781329ba93d5736e7441c06e5a9e5b43695a"
+    },
+    "bind": "loopback",
+    "mode": "local",
+    "port": 18789,
+    "tailscale": {
+      "mode": "off",
+      "resetOnExit": false
+    }
+  },
+  "meta": {
+    "lastTouchedAt": "2026-05-31T22:36:15.044Z",
+    "lastTouchedVersion": "2026.5.28"
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "ollama": {
+        "api": "ollama",
+        "apiKey": "ollama-local",
+        "baseUrl": "http://127.0.0.1:11434",
+        "models": [
+          {
+            "contextWindow": 524288,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "minimax-m3:cloud",
+            "input": [
+              "text",
+              "image"
+            ],
+            "name": "minimax-m3:cloud",
+            "reasoning": true
+          },
+          {
+            "compat": {
+              "supportsTools": true,
+              "supportsUsageInStreaming": true
+            },
+            "contextWindow": 262144,
+            "cost": {
+              "cacheRead": 0,
+              "cacheWrite": 0,
+              "input": 0,
+              "output": 0
+            },
+            "id": "qwen3:4b",
+            "input": [
+              "text"
+            ],
+            "maxTokens": 8192,
+            "name": "qwen3:4b",
+            "reasoning": true
+          }
+        ]
+      }
+    }
+  },
+  "plugins": {
+    "entries": {
+      "ollama": {
+        "enabled": true
+      }
+    }
+  },
+  "session": {
+    "dmScope": "per-channel-peer"
+  },
+  "tools": {
+    "profile": "coding",
+    "web": {
+      "search": {
+        "enabled": true,
+        "provider": "ollama"
+      }
+    }
+  },
+  "wizard": {
+    "lastRunAt": "2026-05-31T22:36:14.950Z",
+    "lastRunCommand": "onboard",
+    "lastRunMode": "local",
+    "lastRunVersion": "2026.5.28"
+  }
+}

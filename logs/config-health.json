@@ -1,0 +1,37 @@
+{
+  "entries": {
+    "/home/kali/.openclaw/openclaw.json": {
+      "lastKnownGood": {
+        "hash": "233f99a89e1f06ccb481ca3572d165b947ee1839cee5b847ec1c7bf487006133",
+        "bytes": 2130,
+        "mtimeMs": 1782530769728.7576,
+        "ctimeMs": 1782530769728.7576,
+        "dev": "2049",
+        "ino": "3933380",
+        "mode": 384,
+        "nlink": 1,
+        "uid": 1000,
+        "gid": 1000,
+        "hasMeta": true,
+        "gatewayMode": "local",
+        "observedAt": "2026-06-27T03:26:19.153Z"
+      },
+      "lastObservedSuspiciousSignature": null,
+      "lastPromotedGood": {
+        "hash": "233f99a89e1f06ccb481ca3572d165b947ee1839cee5b847ec1c7bf487006133",
+        "bytes": 2130,
+        "mtimeMs": 1782530769728.7576,
+        "ctimeMs": 1782530769728.7576,
+        "dev": "2049",
+        "ino": "3933380",
+        "mode": 33152,
+        "nlink": 1,
+        "uid": 1000,
+        "gid": 1000,
+        "hasMeta": true,
+        "gatewayMode": "local",
+        "observedAt": "2026-06-27T03:26:18.620Z"
+      }
+    }
+  }
+}
